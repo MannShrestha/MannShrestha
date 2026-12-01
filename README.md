@@ -2,7 +2,7 @@
 
 <h1 align="center">I'm Mann 😀</h1>
 
-<h4 align="center">I'm a Data Scientist </h4>
+<h4 align="center">I'm a Data Scientist | Machine Learning Engineer | MLOps </h4>
 
 
 
@@ -18,7 +18,7 @@
 
 * MLOps
   
-* 🧠  Currently I'm learning Generative AI, Big Data
+* 🧠  Currently I'm learning Generative AI, Big Data, GEE
   
 
 
